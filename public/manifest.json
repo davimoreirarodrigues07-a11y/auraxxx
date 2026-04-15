@@ -1,0 +1,17 @@
+{
+  "name": "WhatsApp",
+  "short_name": "WhatsApp",
+  "description": "WhatsApp Messenger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#128C7E",
+  "theme_color": "#075E54",
+  "icons": [
+    {
+      "src": "/whatsapp-icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
